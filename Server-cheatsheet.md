@@ -1,4 +1,4 @@
-# Nginx
+## Nginx
 
 * `/etc/nginx/sites-available` - configurations of all sites that are available
 * `/etc/nginx/sites-enabled` - sym links to configurations in `sites-available`
@@ -7,11 +7,25 @@ Restart
 
     nginx -s reload
 
-# Thin
+## Thin
 
     thin [options] start|stop|restart|config|install
 
 Restart with configuration
 
     bundle exec thin -C config/thin/production.yml
+
+Logs (in rails root)
+
+   tail -f logs/thin.0.log
+
+## Misc tools
+
+Check that host is up
+
+    ping [host]
+
+Check that host and port is accessible
+
+    telnet [host] [port]
 
