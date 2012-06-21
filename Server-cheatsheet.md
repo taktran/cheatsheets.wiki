@@ -1,0 +1,17 @@
+# Nginx
+
+* `/etc/nginx/sites-available` - configurations of all sites that are available
+* `/etc/nginx/sites-enabled` - sym links to configurations in `sites-available`
+
+Restart
+
+    nginx -s reload
+
+# Thin
+
+    thin [options] start|stop|restart|config|install
+
+Restart with configuration
+
+    bundle exec thin -C config/thin/production.yml
+
