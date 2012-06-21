@@ -17,7 +17,7 @@ Restart with configuration
 
 Logs (in rails root)
 
-   tail -f logs/thin.0.log
+    tail -f logs/thin.0.log
 
 ## Misc tools
 
