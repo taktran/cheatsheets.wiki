@@ -45,7 +45,7 @@ Modified from [optionparser](http://ruby.about.com/od/advancedruby/a/optionparse
 
     puts "Being verbose" if OPTIONS[:verbose]
     puts "Being quick" if OPTIONS[:quick]
-    puts "Logging to file #{options[:logfile]}" if OPTIONS[:logfile]
+    puts "Logging to file #{OPTIONS[:logfile]}" if OPTIONS[:logfile]
 
     ARGV.each do|f|
       puts "Argv: #{f}..."
