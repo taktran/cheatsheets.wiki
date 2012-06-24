@@ -4,27 +4,28 @@ Modified from [optionparser](http://ruby.about.com/od/advancedruby/a/optionparse
 
     require 'optparse'
 
-    options = {}
+    SCRIPT_NAME = "rename.rb"
+    OPTIONS = {}
 
     optparse = OptionParser.new do|opts|
       # Set a banner, displayed at the top
       # of the help screen.
-      opts.banner = "Usage: rename.rb [options] folder"
+      opts.banner = "Usage: #{SCRIPT_NAME} [options] file1 file2..."
 
       # Define the options, and what they do
-      options[:verbose] = false
+      OPTIONS[:verbose] = false
       opts.on( '-v', '--verbose', 'Output more information' ) do
-        options[:verbose] = true
+        OPTIONS[:verbose] = true
       end
 
-      options[:quick] = false
+      OPTIONS[:quick] = false
       opts.on( '-q', '--quick', 'Perform the task quickly' ) do
-        options[:quick] = true
+        OPTIONS[:quick] = true
       end
 
-      options[:logfile] = nil
+      OPTIONS[:logfile] = nil
       opts.on( '-l', '--logfile FILE', 'Write log to FILE' ) do|file|
-        options[:logfile] = file
+        OPTIONS[:logfile] = file
       end
 
       # This displays the help screen, all programs are
@@ -39,12 +40,12 @@ Modified from [optionparser](http://ruby.about.com/od/advancedruby/a/optionparse
     # of the parse method. The 'parse' method simply parses
     # ARGV, while the 'parse!' method parses ARGV and removes
     # any options found there, as well as any parameters for
-    # the options. What's left is the list of files to resize.
+    # the options. What's left is the list of files to process.
     optparse.parse!
 
-    puts "Being verbose" if options[:verbose]
-    puts "Being quick" if options[:quick]
-    puts "Logging to file #{options[:logfile]}" if options[:logfile]
+    puts "Being verbose" if OPTIONS[:verbose]
+    puts "Being quick" if OPTIONS[:quick]
+    puts "Logging to file #{options[:logfile]}" if OPTIONS[:logfile]
 
     ARGV.each do|f|
       puts "Argv: #{f}..."
