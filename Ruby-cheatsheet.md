@@ -1,3 +1,9 @@
+## RSpec
+
+Pending tests
+
+    pending "Not done yet"
+
 ## Command line options
 
 Modified from [optionparser](http://ruby.about.com/od/advancedruby/a/optionparser.htm).
