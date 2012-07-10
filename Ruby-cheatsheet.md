@@ -1,6 +1,10 @@
 ## RSpec
 
-Run tests: `bundle exec rake spec`
+Run tests
+
+    bundle exec rake spec
+    bundle exec spec --color spec/models/something.rb 
+
 
 Pending tests
 
