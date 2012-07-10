@@ -1,5 +1,7 @@
 ## RSpec
 
+Run tests: `bundle exec rake spec`
+
 Pending tests
 
     pending "Not done yet"
