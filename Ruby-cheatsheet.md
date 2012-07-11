@@ -1,3 +1,10 @@
+## Rails
+
+To start with debugger
+
+    script/server --debugger # rails 2
+    rake server --debugger   # rails 3
+
 ## RSpec
 
 Run tests
