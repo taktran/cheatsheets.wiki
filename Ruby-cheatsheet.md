@@ -27,6 +27,10 @@ namespace "spec" do
 end
 ```
 
+## Capybara
+
+See https://gist.github.com/428105
+
 ## Command line options
 
 Modified from [optionparser](http://ruby.about.com/od/advancedruby/a/optionparser.htm).
