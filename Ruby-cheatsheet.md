@@ -34,6 +34,12 @@ namespace "spec" do
 end
 ```
 
+## Mongomapper
+
+Delete all with a condition
+
+    Model.delete_all(:attr => attr)
+
 ## Capybara
 
 See https://gist.github.com/428105
