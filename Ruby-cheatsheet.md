@@ -44,6 +44,12 @@ Delete all with a condition
 
     Model.delete_all(:attr => attr)
 
+Comparators (from [querying](http://mongomapper.com/documentation/plugins/querying.html))
+
+    patients = Patient.where( :last_name.gte => 'A', :last_name.lt => 'B' ).count
+    #=> 1803
+
+
 ## Capybara
 
 See https://gist.github.com/428105
