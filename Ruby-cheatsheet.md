@@ -36,6 +36,10 @@ end
 
 ## Mongomapper
 
+To search for `_id` in MongoHub
+
+    {"_id": ObjectId("222222")}
+
 Delete all with a condition
 
     Model.delete_all(:attr => attr)
