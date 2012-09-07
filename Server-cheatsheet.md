@@ -7,6 +7,10 @@ Restart
 
     nginx -s reload
 
+Logs
+
+    tail -f /var/log/nginx/error.log
+
 ## Thin
 
     thin [options] start|stop|restart|config|install
@@ -28,4 +32,3 @@ Check that host is up
 Check that host and port is accessible
 
     telnet [host] [port]
-
