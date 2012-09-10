@@ -11,6 +11,10 @@ Logs
 
     tail -f /var/log/nginx/error.log
 
+## Server services
+
+In the `/etc/init.d/` directory
+
 ## Thin
 
     thin [options] start|stop|restart|config|install
