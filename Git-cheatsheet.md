@@ -1,3 +1,7 @@
+Reset branch to origin version
+
+    git reset --hard origin/[branch name]
+
 Push remote
 
     git push origin newfeature
