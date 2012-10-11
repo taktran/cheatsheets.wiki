@@ -41,7 +41,7 @@ Memory/Disk usage
 
     top
 
-    # Or, even better
+    # Or, even better (press f5 for hierarchical view)
     htop
 
     # May require installation with
