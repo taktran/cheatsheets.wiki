@@ -36,3 +36,13 @@ Check that host is up
 Check that host and port is accessible
 
     telnet [host] [port]
+
+Memory/Disk usage
+
+    top
+
+    # Or, even better
+    htop
+
+    # May require installation with
+    yum install htop
