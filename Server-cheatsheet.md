@@ -46,3 +46,13 @@ Memory/Disk usage
 
     # May require installation with
     yum install htop
+
+## Misc
+
+Zip folder
+
+    zip -r file.zip folder
+
+Secure copy
+
+    scp file1.txt hello@server.com:somedir
