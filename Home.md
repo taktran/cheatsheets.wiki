@@ -1,1 +1,1 @@
-Welcome to the cheatsheets wiki!
+See https://github.com/taktran/cheatsheets/wiki/_pages
