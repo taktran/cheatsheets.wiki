@@ -49,6 +49,10 @@ Memory/Disk usage
 
 ## Misc
 
+Symbolic links
+
+    ln -s [target dir/file] ./[shortcut]
+
 Zip folder
 
     zip -r file.zip folder
@@ -57,6 +61,6 @@ Secure copy
 
     scp file1.txt hello@server.com:somedir
 
-Installing
+Installing programs
 
     sudo aptitude install [program]
