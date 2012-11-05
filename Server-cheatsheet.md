@@ -56,3 +56,7 @@ Zip folder
 Secure copy
 
     scp file1.txt hello@server.com:somedir
+
+Installing
+
+    sudo aptitude install [program]
