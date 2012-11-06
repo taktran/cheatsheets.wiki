@@ -121,3 +121,8 @@ Modified from [optionparser](http://ruby.about.com/od/advancedruby/a/optionparse
     cap invoke
 
 http://cheat.errtheblog.com/s/capistrano/
+
+### Common problems
+
+* Referencing incorrect repository url when deploying - if repository has changed, need to delete `/shared/cache-copy`
+* `fatal: The remote end hung up unexpectedly` - need to add repo to `~/.ssh/authorized_keys` file. Can do a `git clone` from the server to do this.
