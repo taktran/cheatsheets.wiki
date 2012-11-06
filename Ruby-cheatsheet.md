@@ -111,3 +111,13 @@ Modified from [optionparser](http://ruby.about.com/od/advancedruby/a/optionparse
     ARGV.each do|f|
       puts "Argv: #{f}..."
     end
+
+## Capistrano
+
+    cap [name] deploy:setup
+    cap [name] deploy
+
+    # Invoke commands
+    cap invoke
+
+http://cheat.errtheblog.com/s/capistrano/
