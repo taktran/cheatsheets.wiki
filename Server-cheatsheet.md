@@ -64,3 +64,7 @@ Secure copy
 Installing programs
 
     sudo aptitude install [program]
+
+Grep with colours
+
+    egrep -w 'dispatch' --color'
