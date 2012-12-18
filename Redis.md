@@ -4,12 +4,14 @@ http://redis.io/commands
 
     hget [key] [field]
 
-    smembers
-
 
 List all keys
 
     keys *
+
+Get the members of a set
+
+    smembers [set]
 
 ## pubsub
 
