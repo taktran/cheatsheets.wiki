@@ -14,3 +14,16 @@ Add the following so you can just use ‘git push’, and view how many commits 
 
     git config --add branch.master.remote origin
     git config --add branch.master.merge refs/heads/master
+
+## Track an existing branch
+
+When you have a local branch that is also on `origin`
+
+    git config --add branch.[local branch].remote origin
+    git config --add branch.[local branch].merge refs/heads/[remote branch]
+
+This generates in `.git/config`
+
+    [branch "[local branch]"]
+        remote = origin
+        merge = refs/heads/[remote branch]
