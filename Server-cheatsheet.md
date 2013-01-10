@@ -47,6 +47,34 @@ Memory/Disk usage
     # May require installation with
     yum install htop
 
+## Installing `postgres`
+
+On ubuntu: https://help.ubuntu.com/community/PostgreSQL
+
+    sudo aptitude install postgresql-9.1 
+
+Set up first db and `postgres` user
+
+    $ sudo -u postgres psql postgres      # Or relevant command from help docs
+    psql (9.1.5)
+    Type "help" for help.
+
+    postgres=# \password postgres
+
+Edit `/etc/postgresql/9.1/main/pg_hba.conf` to allow users to log on eg,
+
+    host    all         all         192.168.100.0/24        md5
+
+Make sure there isn't a line that blocks you logging in.
+
+Restart the server
+
+    sudo service postgresql restart
+
+Connect with [pgAdmin](http://www.pgadmin.org/download/macosx.php).
+
+Default port is 5432 (defined in `/etc/postgresql/9.1/main/postgresql.conf`)
+
 ## Misc
 
 Symbolic links
