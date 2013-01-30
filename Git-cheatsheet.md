@@ -15,6 +15,11 @@ Add the following so you can just use `git push`, and view how many commits are 
     git config --add branch.master.remote origin
     git config --add branch.master.merge refs/heads/master
 
+Squash another branch into current branch
+
+    git merge --squash [other-branch]
+    # All changes staged but not committed
+
 ## Track an existing branch
 
 When you have a local branch that is also on `origin`
