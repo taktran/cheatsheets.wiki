@@ -21,6 +21,16 @@ Pending tests
 
     pending "Not done yet"
 
+Focus specs
+
+    # spec_helper.rb
+    RSpec.configure do |conf|
+        conf.filter_run_including :focus => true
+    end
+
+    # spec
+    describe "something", :focus => true do
+    end
 
 Rake task to run a particular spec file
 
