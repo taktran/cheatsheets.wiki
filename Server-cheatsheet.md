@@ -95,7 +95,7 @@ Installing programs
 
 Grep with colours
 
-    egrep -w 'dispatch' --color'
+    egrep -w 'dispatch' --color
 
 Compress
 
