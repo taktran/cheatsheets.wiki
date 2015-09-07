@@ -97,6 +97,10 @@ Grep with colours
 
     egrep -w 'dispatch' --color'
 
+Compress
+
+    tar –czvf foldername.tar.gz foldername
+
 Uncompress
 
     # gzip tar file (.tgz or .tar.gz)
