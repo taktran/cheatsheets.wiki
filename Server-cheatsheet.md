@@ -99,7 +99,7 @@ Grep with colours
 
 Compress
 
-    tar –czvf foldername.tar.gz foldername
+    tar -czvf foldername.tar.gz foldername
 
 Uncompress
 
