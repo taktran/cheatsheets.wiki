@@ -29,7 +29,7 @@ Delete all tags
 
 Push empty commit message
 
-    git commit --allow-empty -m
+    git commit --allow-empty -m "Some commit message"
 
 ## Track an existing branch
 
