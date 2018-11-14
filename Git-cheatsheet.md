@@ -6,6 +6,9 @@ Push remote
 
     git push origin newfeature
 
+    # Push local branch to origin
+    git push -u origin [local-branch-name]
+
 Pull remote
 
     git checkout --track -b new_feature_name origin/new_feature_name
@@ -19,6 +22,14 @@ Squash another branch into current branch
 
     git merge --squash [other-branch]
     # All changes staged but not committed
+
+Delete all tags
+
+    git tag -l | xargs git tag -d
+
+Push empty commit message
+
+    git commit --allow-empty -m
 
 ## Track an existing branch
 
