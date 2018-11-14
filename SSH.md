@@ -1,4 +1,4 @@
-Add ssh key
+Use ssh key
 
     ssh -i ~/.ssh/id_rsa [url]
 
