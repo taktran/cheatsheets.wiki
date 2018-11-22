@@ -11,3 +11,10 @@ https://medium.freecodecamp.org/node-js-child-processes-everything-you-need-to-k
 Code examples:
 
 [Promise vs Callback exec](https://repl.it/@taktran/Child-process)
+
+## CLI
+
+### Integration tests
+
+https://medium.com/@zorrodg/integration-tests-on-node-js-cli-part-1-why-and-how-fa5b1ba552fe
+https://medium.com/@zorrodg/integration-tests-on-node-js-cli-part-2-testing-interaction-user-input-6f345d4b713a
