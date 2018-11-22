@@ -31,6 +31,10 @@ Push empty commit message
 
     git commit --allow-empty -m "Some commit message"
 
+Show diff of stash
+
+    git stash show -p "stash@{1}"
+
 ## Track an existing branch
 
 When you have a local branch that is also on `origin`
