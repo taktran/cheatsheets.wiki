@@ -21,7 +21,8 @@ eg,
 
 Spy on
 
-    jest.spyOn(console, 'error').mockImplementation()
+    jest.spyOn(console, 'error')
+      .mockImplementation() // Ignores implementation
       .mockName('console.error');
 
 Check arguments
