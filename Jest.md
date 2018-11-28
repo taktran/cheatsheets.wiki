@@ -19,6 +19,16 @@ eg,
 │   └── user.js
 ```
 
+Spy on
+
+    jest.spyOn(console, 'error').mockImplementation()
+      .mockName('console.error');
+
+Check arguments
+
+    expect(console.error.mock.calls[0][0]).toMatch('Some error');
+    
+
 ## Cheatsheets
 
 * https://github.com/sapegin/jest-cheat-sheet
