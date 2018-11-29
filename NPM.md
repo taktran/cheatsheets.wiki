@@ -1,1 +1,1 @@
-Calculated [semver](https://semver.npmjs.com/)
+[Calculate semver](https://semver.npmjs.com/)
