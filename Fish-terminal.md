@@ -14,13 +14,13 @@ fish
 set -x HELLO world
 ```
 
-### Combining
+### Combining
 
 `&&` -> `; and`
 
 eg, `ls; and pwd`
 
-### Run script
+### Run script
 
 `bash`
 ```bash
