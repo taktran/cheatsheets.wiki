@@ -1,13 +1,15 @@
 ## Bash -> Fish
 
-### Environment variables
+### Environment variables
 
-`bash`
+bash
+
 ```bash
 export HELLO=world
 ```
 
-`fish`
+fish
+
 ```bash
 set -x HELLO world
 ```
