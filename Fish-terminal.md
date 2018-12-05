@@ -22,12 +22,14 @@ eg, `ls; and pwd`
 
 ### Run script
 
-`bash`
+bash
+
 ```bash
 ${SOME_PATH}/script.js
 ```
 
-`fish`
+fish
+
 ```bash
 eval "$SOME_PATH/script.js"
 ```
