@@ -6,6 +6,10 @@ Use github branch in deps
       "some-tool": "taktran/some-tool#branch-name",
     }
 
-## View package info
+## View package info (from repository)
 
-`npm view [package-name]`
+    npm view [package-name]
+
+## View specific local package version
+
+    npm ls [package-name]
