@@ -36,4 +36,8 @@ eval "$SOME_PATH/script.js"
 ```bash
 echo (heroku some_command)
 ```
-
+```bash
+curl https://something.com -H "Authorization: Bearer "(get-bearer-cmd)
+# or
+curl https://something.com -H "Authorization: Bearer "(get-bearer-cmd)""
+```
