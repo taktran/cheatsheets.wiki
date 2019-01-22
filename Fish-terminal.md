@@ -33,5 +33,7 @@ fish
 ```bash
 eval "$SOME_PATH/script.js"
 ```
-
+```bash
+echo (heroku some_command)
+```
 
