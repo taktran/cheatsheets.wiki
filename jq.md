@@ -27,3 +27,22 @@ becomes
   "name": "something2"
 }
 ```
+
+To wrap that in an array
+
+```
+jq '[.repositories[] | { name: .name }]'
+```
+
+outputs
+
+```
+[
+  {
+    "name": "something"
+  },
+  {
+    "name": "something2"
+  }
+]
+```
