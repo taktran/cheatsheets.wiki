@@ -23,3 +23,12 @@ WITH l, count(g) AS numGroups
 WHERE numGroups = 1
 RETURN count(l)
 ```
+
+Licenses with no group with the same license uuid
+
+```
+MATCH (l:License)-[:member]->(g:Group)
+WITH l, l.uuid AS licenceId, collect(g.uuid) AS groupIDs
+WHERE NOT licenceId IN groupIDs
+RETURN l
+```
