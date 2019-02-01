@@ -14,3 +14,12 @@ WHERE u.uuid IN [
     "uuid-3"
 ] RETURN u
 ```
+
+Number of licenses with 1 group
+
+```
+MATCH (l:License)-[member]->(g:Group)
+WITH l, count(g) AS numGroups
+WHERE numGroups = 1
+RETURN count(l)
+```
