@@ -6,6 +6,10 @@ Disabling console.log
 
     jest.spyOn(console, 'error').mockImplementation();
 
+[Show console logs](https://github.com/facebook/jest/issues/2441#issuecomment-450779803)
+
+    jest --verbose=false
+
 ## Mocks
 
 Put mocks with the code in the `__mocks__` folder alongside the code
