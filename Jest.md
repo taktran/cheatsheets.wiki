@@ -12,6 +12,10 @@ Disabling console.log
 
 ## Mocks
 
+```
+const mockSomething = jest.fn();
+```
+
 Put mocks with the code in the `__mocks__` folder alongside the code
 
 eg,
