@@ -36,7 +36,7 @@ Spy on
 Check arguments
 
     expect(console.error).toBeCalledWith(expect.stringContaining('Some error'));
-    // Or
+    // or
     expect(console.error.mock.calls[0][0]).toMatch('Some error');
     
 
