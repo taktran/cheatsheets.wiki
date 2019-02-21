@@ -13,3 +13,7 @@ Use github branch in deps
 ## View specific local package version
 
     npm ls [package-name]
+
+## Silence NPM errors
+
+    npm run [script] --silent
