@@ -46,3 +46,14 @@ outputs
   }
 ]
 ```
+
+## Usages
+
+Find text search results from GitHub
+
+    curl -H "Authorization: token $GITHUB_PERSONAL_ACCESS_TOKEN" \
+         -H "Accept: application/vnd.github.v3.text-match+json, application/vnd.github.mercy-preview" \
+         "https://api.github.com/search/code?q=<query-string>" \
+      | jq ".items[] | { name: .repository.name, path: .path, fragment: .text_matches[].fragment }"
+
+where `<query-string>` is the GitHub search query
