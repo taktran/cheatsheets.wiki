@@ -57,3 +57,5 @@ Find text search results from GitHub
       | jq ".items[] | { name: .repository.name, path: .path, fragment: .text_matches[].fragment }"
 
 where `<query-string>` is the GitHub search query. To explicitly filter, you can also add `select(.text_matches[].fragment | test("<query-string>"))` to match complete results
+
+Get JSON raw output (instead of string encoded), use `--raw-output`
