@@ -11,3 +11,10 @@ Only output (ie, send standard error to `/dev/null`)
 ```bash
 [cmd] 2> /dev/null
 ```
+
+## `xargs`
+
+> xargs reads items from the standard input or pipes, delimited by blanks or newlines, and executes the command one or more times with any initial-arguments followed by items read from standard input. Blank lines on the standard input are ignored.
+
+https://neverendingsecurity.wordpress.com/2015/04/13/xargs-commands-cheatsheet/
+
