@@ -18,3 +18,11 @@ Only output (ie, send standard error to `/dev/null`)
 
 https://neverendingsecurity.wordpress.com/2015/04/13/xargs-commands-cheatsheet/
 
+Use `-t` to print the command being run
+
+```bash
+echo 'one two three' | xargs -t rm
+rm one two three
+```
+
+https://shapeshed.com/unix-xargs/
