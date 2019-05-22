@@ -37,4 +37,12 @@ pre two
 pre three
 ```
 
+## `read`
 
+Read input from user
+
+```
+$ echo "$(read -p 'Tell me something? ' something; echo $something)"
+Tell me something? hello
+hello
+```
