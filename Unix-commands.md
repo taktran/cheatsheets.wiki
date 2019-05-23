@@ -46,3 +46,13 @@ $ echo "$(read -p 'Tell me something? ' something; echo $something)"
 Tell me something? hello
 hello
 ```
+
+## `exit`
+
+Exits with error when non-zero
+
+```
+$ $(exit 0) || echo hello
+$ $(exit 1) || echo hello
+hello
+```
