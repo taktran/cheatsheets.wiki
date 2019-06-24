@@ -1,5 +1,31 @@
 [jq](https://stedolan.github.io/jq/)
 
+## Convert to string
+
+```
+$ cat tmp/tako-test.json | jq -r '. | "\(.repository): \(.resource)"'
+Financial-Times/tako: ["probot-app","heroku-app"]
+```
+
+where `tmp/tako-test.json` is:
+
+```
+{
+  "type": "resource",
+  "repository": "Financial-Times/tako",
+  "resource": [
+    "probot-app",
+    "heroku-app"
+  ]
+}
+```
+
+the format is `'. | "[template-string]"'`
+the `-r` is to get raw output (so it doesn't escape quotation marks)
+
+
+## Arrays
+
 Get all values in an array
 
 ```
