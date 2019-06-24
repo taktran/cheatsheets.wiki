@@ -23,6 +23,7 @@ where `tmp/tako-test.json` is:
 Notes:
 
 * format is `'. | "[template-string]"'`
+* `\` escapes special characters in the template string
 * `-r` is to get raw output (so it doesn't escape quotation marks)
 
 
