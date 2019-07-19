@@ -56,3 +56,17 @@ $ $(exit 0) || echo hello
 $ $(exit 1) || echo hello
 hello
 ```
+
+## `curl`
+
+Get headers
+
+```
+curl -I
+```
+
+Follow redirects
+
+```
+curl -L
+```
