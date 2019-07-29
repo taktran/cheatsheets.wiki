@@ -14,9 +14,7 @@ Disabling console.log
 
 ```
 it('some test', async () => {
-  await expect(
-    Promise.reject('error!')
-  ).rejects.toThrowError('error!');
+  await expect(Promise.reject('error!')).rejects.toEqual('error!');
 });
 ```
 
