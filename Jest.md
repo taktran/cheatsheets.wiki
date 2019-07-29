@@ -12,6 +12,14 @@ Disabling console.log
 
 ## Tests for throwing errors
 
+```
+it('some test', async () => {
+  await expect(
+    Promise.reject('error!')
+  ).rejects.toThrowError('error!');
+});
+```
+
 https://repl.it/@taktran/jest-toThrowError-with-async
 
 ## Mocks
