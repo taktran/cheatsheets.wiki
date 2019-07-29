@@ -10,6 +10,10 @@ Disabling console.log
 
     jest --verbose=false
 
+## Tests for throwing errors
+
+https://repl.it/@taktran/jest-toThrowError-with-async
+
 ## Mocks
 
 ```
